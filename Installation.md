@@ -1,5 +1,3 @@
-Welcome to the bpm-counter wiki!
-
 
 Copy the bpm-counter.py in some DIRECTORY, open a terminal and change to it ($ is the command prompt on my Linux system):
 
